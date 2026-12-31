@@ -1,0 +1,97 @@
+/*!
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face{font-family:Space Grotesk;src:url(/pr-175/assets/space-grotesk.BhU9QXUp.woff2)format("woff2");font-style:normal;font-weight:400 700;font-display:swap}@font-face{font-family:IBM Plex Sans;src:url(/pr-175/assets/ibm-plex-sans.IvpUvPa2.woff2)format("woff2");font-style:normal;font-weight:400 700;font-display:swap}:root{--ink:#151721;--quiet:#505462;--page:#e1e5ed;--surface:#f5f6fa;--field:#fff;--inset:#eceff5;--ruler:#e4e8f0;--line:#a4acbd;--grid:#cad0dd;--control:#747988;--lavender:#c5b7ed;--teal:#a8d7ce;--focus:#5335ad;--link:#45308b;--heading:"Space Grotesk", system-ui, sans-serif;--body:"IBM Plex Sans", system-ui, sans-serif;font-family:var(--body);color:var(--ink);background:var(--page);color-scheme:light}.site-header,.site-footer{width:100%;max-width:1340px;font-family:var(--body);flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 20px;margin-inline:auto;padding:12px clamp(12px,3vw,24px);font-size:16px;line-height:1.6;display:flex}.site-header nav,.site-footer nav{flex-wrap:wrap;align-items:center;gap:0 20px;display:flex}.site-header nav{margin-inline-start:auto}.site-header nav a,.site-footer a,.site-brand{align-items:center;min-height:44px;display:inline-flex}.site-header nav a{color:var(--ink);text-decoration:none}.site-header nav a:is(:hover,[aria-current]){text-decoration:underline 3px;text-decoration-color:var(--focus);text-underline-offset:7px}.site-brand img{width:auto;height:34px;display:block}.site-session{align-items:center;gap:12px;display:flex}.site-session [role=status]:empty{display:none}.site-session [role=status]{color:var(--quiet);font-size:14px}.site-button{border:1px solid var(--focus);min-width:96px;min-height:44px;color:var(--ink);background:var(--lavender);font:inherit;cursor:pointer;border-radius:22px;justify-content:center;align-items:center;padding:8px 20px;font-weight:600;text-decoration:none;display:inline-flex}.site-button:hover:not(:disabled){background:color-mix(in srgb, var(--lavender), var(--focus) 15%)}.site-button[hidden]{display:none}button.site-button{background:var(--surface)}.site-footer{border-block-start:1px solid var(--line);color:var(--quiet);margin-block-start:24px;font-size:14px}@media (width<=690px){.site-header nav{order:1;width:100%;margin:0}}*{box-sizing:border-box}body{margin:0;line-height:1.6}main{max-width:1340px;margin:auto;padding-inline:clamp(12px,3vw,24px)}a{color:var(--link);text-underline-offset:3px}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}h1,h2,h3{font-family:var(--heading);letter-spacing:-.035em;text-wrap:balance;line-height:1.15}.skip{z-index:1;background:var(--field);padding:10px 14px;position:absolute;inset-block-start:-100px;inset-inline-start:12px}.skip:focus{inset-block-start:12px}.hero{border:1px solid var(--line);background:var(--surface);border-radius:18px;grid-template-columns:minmax(0,.89fr) minmax(0,1.36fr);align-items:center;gap:clamp(18px,3.5vw,56px);padding:clamp(16px,3.6vw,54px) clamp(14px,3vw,40px);display:grid}.hero-text{border-inline-start:7px solid var(--lavender);border-radius:22px 0 0 22px;padding-inline-start:clamp(11px,2vw,26px)}.hero h1{margin:0;font-size:clamp(31px,4.7vw,72px);line-height:1.04}.hero p{max-width:42ch;color:var(--quiet);margin:18px 0 22px;font-size:clamp(16px,1.4vw,19px)}.hero figure{margin:0}.hero-frame{aspect-ratio:1.71;border:1px solid var(--control);border-radius:12px;position:relative;overflow:hidden}.hero-shot{aspect-ratio:3/2;position:absolute;inset:-12% 0 auto}.hero-shot img:first-child{width:100%;height:auto;display:block}.hero-screen{clip-path:polygon(0 0,99.3% .3%,100% 100%,.12% 99.6%);filter:brightness(.96)saturate(.9);width:29.82%;height:27.3%;position:absolute;inset:36.35% auto auto 62.32%}.hero figcaption{margin-block-start:8px;font-size:14px}.features{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-block:32px;padding-inline:clamp(0px,3vw,40px);display:grid}.features>div{border-inline-start:3px solid var(--teal);padding-inline-start:14px}.features h2{margin:0 0 6px;font-size:19px}.features p{color:var(--quiet);margin:0}.prose{margin-block:32px;padding-inline:clamp(0px,3vw,40px)}.prose>*{max-width:72ch}.prose>p:has(>img){max-width:960px;margin-block:20px 24px}.prose img{border:1px solid var(--line);border-radius:10px;max-width:100%;height:auto;display:block}.prose>p:has(>img+img){grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;display:grid}.prose h1{margin:0 0 16px;font-size:clamp(31px,4vw,48px)}.prose h2{margin:36px 0 10px;font-size:24px}.prose :is(p,ul,ol){margin:0 0 14px}.prose li{margin-block:4px}.prose .updated{color:var(--quiet);font-size:14px}.prose table{border-collapse:collapse;margin-block-end:14px;display:block;overflow-x:auto}.prose :is(th,td){border-block-end:1px solid var(--line);text-align:start;vertical-align:top;padding:8px 12px 8px 0}.instruments{margin-block:32px;padding-inline:clamp(0px,3vw,40px)}.instruments h1{margin:0 0 12px;font-size:clamp(31px,4vw,48px)}.instruments h2{margin:48px 0 8px;font-size:28px}.instruments h3{margin:0 0 6px;font-size:21px}.instruments :is(h2,h3){scroll-margin-block-start:16px}.instruments p{max-width:72ch;margin:0 0 12px}.instruments .lead{color:var(--quiet);font-size:18px}.instrument-categories{flex-wrap:wrap;gap:0 20px;display:flex}.instrument-categories a{align-items:center;min-height:44px;display:inline-flex}.instrument-list{gap:40px;margin-block-start:20px;display:grid}.instrument{flex-wrap:wrap;align-items:flex-start;gap:12px 32px;display:flex}.instrument>div{border-inline-start:3px solid var(--teal);flex:300px;padding-inline-start:14px}.instrument img{max-width:100%;height:auto;display:block}.instrument ul{flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none;display:flex}.instrument li{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:2px 10px;font-size:14px}[data-category=drums] .instrument-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:32px 24px}[data-category=drums] .instrument{flex-flow:column-reverse;justify-content:flex-end}[data-category=drums] .instrument>div{flex:none}@media (width<=750px){.hero{grid-template-columns:minmax(0,1fr)}.hero-frame{aspect-ratio:1.64}.hero-shot{inset-block-start:-8%}}
